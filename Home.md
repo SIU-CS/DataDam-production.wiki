@@ -1,0 +1,1 @@
+Welcome to the DataDam-production wiki! This a project created by Jackson T. Jones, Brandt Shultz, Ustav Dhungel, and Seth Thomas. The purpose is to monitor the data usage of a device and be able to translate this usage into a format recognizable by the average user.
